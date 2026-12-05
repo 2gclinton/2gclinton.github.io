@@ -1,0 +1,14 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@import "minima";
+
+// Keep tall images (e.g. phone screenshots) from filling the screen.
+// Wide images are unaffected: they only shrink if taller than 70% of the viewport.
+.post-content img {
+  display: block;
+  max-height: 70vh;
+  width: auto;
+  margin: 1em auto;
+}
