@@ -14,6 +14,7 @@ So I built TN Weather Watch, a small app on my iPhone home screen that watches a
 *The Today screen on a quiet Saturday in December*
 
 **What it does**
+
 Every 15 minutes the app collects the latest forecasts, official alerts and news for all 38 districts of Tamil Nadu. It then gives each of the four districts our community lives in (Chennai, Chengalpattu, Kancheepuram and Tiruvallur) a closure risk score for today, tomorrow and the next school day.
 
 The score combines two things:
@@ -29,6 +30,7 @@ Here is the real briefing from this morning, 5 December:
 It correctly noticed that the rain is in the south, that Ramanathapuram closed schools yesterday, and that this weekend is not a concern for us in Chennai.
 
 **When the weather turns**
+
 On a quiet day the app stays quiet. When a system builds in the Bay of Bengal, the Today screen changes. Official alerts and holiday announcements move to the top, and the closure dials climb. The screenshot below is a simulated storm scenario I used for testing, so you can see what the app looks like on a bad day.
 
 ![03-storm.png](/assets/03-storm.png)
@@ -36,10 +38,10 @@ On a quiet day the app stays quiet. When a system builds in the Bay of Bengal, t
 
 I can also compare what four different global forecast models expect at our campus. When ECMWF, GFS, ICON and GEM all agree on heavy rain, I take it seriously. When one model is an outlier, I wait.
 
-**Four forecast models compared day by day**
-
 ![04-models.png](/assets/04-models.png)
-*The translated news feed*
+*Four forecast models compared day by day*
+
+**The translated news feed**
 
 The feed pulls English and Tamil news and Tamil TV updates into one list. Each item is tagged (heavy rain, closure possible, holiday declared) with the date it refers to and the districts it mentions. Tamil headlines get a one-line English summary underneath.
 
@@ -47,18 +49,21 @@ The feed pulls English and Tamil news and Tamil TV updates into one list. Each i
 *Real news from 4 and 5 December, tagged and translated*
 
 **The map**
+
 The map shows a circle for each district, sized by forecast rain and coloured by risk, with live rain radar on top. One tap switches to Windy, and there are quick links to Ventusky and IMD.
 
 ![07-map.png](/assets/07-map.png)
 *District risk map with live radar*
 
 **Alerts I control**
+
 The app sends push notifications to my phone. I choose which districts to watch, how serious something has to be before it wakes me, quiet hours, and a morning and evening digest. If I connect our school calendar, it also warns me when a heavy-rain day lands on an exam or event.
 
 ![06-alerts.png](/assets/06-alerts.png)
 *Notification timing settings*
 
 **Where the data comes from**
+
 * Forecasts: Open-Meteo, for every district plus our campus, including the ECMWF, GFS, ICON and GEM models and a 51-member ECMWF ensemble that gives a real probability of heavy rain (64.5 mm or more, IMD's own threshold).
 * Official warnings: IMD alerts as published through the National Disaster Management Authority's Sachet system.
 * Cyclones: the Global Disaster Alert and Coordination System (GDACS).
@@ -70,6 +75,7 @@ The app sends push notifications to my phone. I choose which districts to watch,
 The AI reads faster than I can, in two languages, and points me at what changed. Whether to close the school remains our decision.
 
 **What it cost**
+
 This took me about an hour of my time, and the AI usage cost a few cents in credits. I described what I wanted to Claude, answered a few questions about my accounts and priorities, and asked for changes when something did not look right on my phone. Claude wrote the code, set up the database and hosting, and fixed the problems we found along the way.
 
 A few years ago, an app like this would have needed a developer and a budget. For me it took an hour, a clear description of the problem, and accounts I already had. If you want to learn how to do this easily and safely, join the Lab.

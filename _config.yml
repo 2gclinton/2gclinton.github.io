@@ -22,7 +22,7 @@ title: Greg Clinton, Ideas
 description: >- # this means to ignore newlines until "baseurl:"
   A personal site by Greg Clinton.
 domain: 2gclinton.github.io
-url: https://2gclinton.github.io # the base hostname & protocol for your site, e.g. http://example.com
+url: https://gclinton.com # the base hostname & protocol for your site, e.g. http://example.com
 baseurl: "/" # the subpath of your site, e.g. /blog
 twitter_username: gswclinton
 github_username:  2gclinton
