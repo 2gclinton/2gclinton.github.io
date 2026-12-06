@@ -78,4 +78,4 @@ The AI reads faster than I can, in two languages, and points me at what changed.
 
 This took me about an hour of my time, and the AI usage cost a few cents in credits. I described what I wanted to Claude, answered a few questions about my accounts and priorities, and asked for changes when something did not look right on my phone. Claude wrote the code, set up the database and hosting, and fixed the problems we found along the way.
 
-A few years ago, an app like this would have needed a developer and a budget. For me it took an hour, a clear description of the problem, and accounts I already had. If you want to learn how to do this easily and safely, join the Lab.
+A few years ago, an app like this would have needed a developer and a budget. For me it took an hour, a clear description of the problem, and accounts I already had.
