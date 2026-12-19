@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A weird meta-moment in teaching"
+title: "Hand-drawn"
 date: 2026-12-19 01:00:00 -0400
 categories:
 ---
