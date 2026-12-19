@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Hand-drawn"
-date: 2026-12-19 01:00:00 -0400
+date: 2026-12-19 00:00:00 +0000
 categories:
 ---
 I was talking to a teacher yesterday who said that, to make sure his students didn't use AI, he assigned them a hand-drawn diagram. He expected them to snap a photo of it with their phones and submit it to Google Classroom.
